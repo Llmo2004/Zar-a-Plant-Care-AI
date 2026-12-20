@@ -13,10 +13,10 @@
 - Uses a fine-tuned **MobileNetV2** model with Transfer Learning.
 - Predicts the top 3 plant species with confidence scores.
 - Provides general plant care guidance, including:
-  - Watering
-  - Light
-  - Soil
-  - Temperature
+   Watering
+   Light
+   Soil
+   Temperature
 
 ## 📊 Key Results
 - **Validation Accuracy:** 92.5%
