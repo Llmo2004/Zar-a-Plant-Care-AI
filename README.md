@@ -6,8 +6,7 @@
 </div>Project Poster
 <div align="center">
   <img src="zarah-poster.png" alt="Zar'a project poster" width="780" />
-# 🌱 Zar'a (زرعة)
-### Houseplant Identifier & Care Guide
+
 
 ## 📌 About the Project
 - Zar'a is a deep-learning application that identifies houseplant species from an uploaded image.
