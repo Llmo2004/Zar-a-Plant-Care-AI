@@ -1,11 +1,11 @@
 <div align="center">
-  <img src="logo.svg" alt="Zar'a logo" width="110" />
+  <img src="assets\logo.svg" alt="Zar'a logo" width="110" />
   <h1>Zar'a | زرعة</h1>
   <h3>Houseplant Identifier &amp; Care Guide</h3>
   <p><strong>Created by Lama </strong></p>
 </div>Project Poster
 <div align="center">
-  <img src="zarah-poster.png" alt="Zar'a project poster" width="780" />
+  <img src="assets\zarah-poster.png" alt="Zar'a project poster" width="780" />
 
 
 ## 📌 About the Project
@@ -42,10 +42,10 @@
 
 ## 📁 Repository Contents
 - `Zar'a.ipynb` – Notebook walkthrough covering the dataset, preprocessing, model, training, evaluation, and inference.
-- `logo.svg` – Project logo.
-- `zarah-poster.png` – Project poster.
-- `confusion_matrix.png` – Model confusion matrix.
-- `Zar'a-1.PNG` to `Zar'a-4.PNG` – Application screenshots.
+- `assets\logo.svg` – Project logo.
+- `assets\zarah-poster.png` – Project poster.
+- `assets\confusion_matrix.png` – Model confusion matrix.
+- `assets\Zar'a-1.PNG` to `assets\Zar'a-4.PNG` – Application screenshots.
 
 ## 📚 Dataset Attribution & Usage Rights
 - **Dataset:** [House Plant Species – Kaggle](https://www.kaggle.com/datasets/kacpergregorowicz/house-plant-species)
