@@ -3,6 +3,16 @@
   <h1>Zar'a | زرعة</h1>
   <h3>Houseplant Identifier &amp; Care Guide</h3>
   <p><strong>Created by Lama </strong></p>
+
+## 🎥 Live Demo
+
+Watch the project demo:
+
+[▶️ Watch Zar'a Demo](demo/Zar_a.mp4)
+
+
+
+
 </div>Project Poster
 <div align="center">
   <img src="assets\zarah-poster.png" alt="Zar'a project poster" width="780" />
